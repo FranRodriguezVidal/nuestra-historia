@@ -81,6 +81,7 @@ export interface StorySection {
   icon: string;
   route: string;
   color: string;
+  isImage?: boolean;
 }
 
 // ─── Galería ──────────────────────────────────────────────────────────────────

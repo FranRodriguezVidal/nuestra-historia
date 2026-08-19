@@ -22,7 +22,11 @@ export function StoryCard({ section, index }: Props) {
       whileTap={{ scale: 0.97 }}
       style={{ '--card-accent': section.color } as React.CSSProperties}
     >
-      <span className={styles.icon}>{section.icon}</span>
+      <span className={styles.icon}>
+        {section.isImage
+          ? <img src={section.icon} alt={section.title} className={styles.iconImg} />
+          : section.icon}
+      </span>
       <div className={styles.content}>
         <h3 className={styles.title}>{section.title}</h3>
         <p className={styles.description}>{section.description}</p>

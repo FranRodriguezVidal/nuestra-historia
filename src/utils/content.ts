@@ -6,9 +6,10 @@ export const STORY_SECTIONS: StorySection[] = [
     id: 'instagram',
     title: 'Instagram',
     description: 'Momentos capturados, historias compartidas.',
-    icon: '📸',
+    icon: '/icons/instagram.svg',
     route: '/instagram',
     color: '#E1306C',
+    isImage: true,
   },
   {
     id: 'whatsapp',
