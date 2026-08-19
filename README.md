@@ -91,7 +91,7 @@ Si aún no tienes un repositorio remoto:
 
 ```bash
 # Crear repositorio en GitHub primero, luego:
-git remote add origin https://github.com/TU_USUARIO/nuestra-historia.git
+git remote add origin https://github.com/FranRodriguezVidal/nuestra-historia.git
 git branch -M main
 git push -u origin main
 ```
