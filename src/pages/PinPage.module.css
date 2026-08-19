@@ -1,0 +1,213 @@
+.page {
+  position: relative;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+/* ─── Fondo ───────────────────────────────────────────────────────────────── */
+.bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.orb1 {
+  position: absolute;
+  width: min(70vw, 400px);
+  height: min(70vw, 400px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.2) 0%, transparent 70%);
+  top: -20%;
+  right: -20%;
+}
+
+.orb2 {
+  position: absolute;
+  width: min(60vw, 350px);
+  height: min(60vw, 350px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 160, 160, 0.15) 0%, transparent 70%);
+  bottom: -15%;
+  left: -15%;
+}
+
+/* ─── Contenido ───────────────────────────────────────────────────────────── */
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-6);
+  width: 100%;
+  max-width: 360px;
+}
+
+/* ─── Header ──────────────────────────────────────────────────────────────── */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--color-text);
+  font-style: italic;
+}
+
+.hintToggle {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+}
+
+.hintToggle:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.hint {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+  overflow: hidden;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+}
+
+/* ─── Puntos PIN ──────────────────────────────────────────────────────────── */
+.dots {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  justify-content: center;
+  height: 1.5rem;
+}
+
+.dots.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+.dots.dotsUnlocked .dot {
+  background: #4ade80;
+  border-color: #4ade80;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  15%       { transform: translateX(-8px); }
+  30%       { transform: translateX(8px); }
+  45%       { transform: translateX(-6px); }
+  60%       { transform: translateX(6px); }
+  75%       { transform: translateX(-3px); }
+  90%       { transform: translateX(3px); }
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-text-subtle);
+  background: transparent;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.dot.dotFilled {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* ─── Teclado estilo iPhone ───────────────────────────────────────────────── */
+.keypad {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.key {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1.4;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  gap: 1px;
+  padding: var(--space-2);
+}
+
+.key:active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.keyEmpty {
+  aspect-ratio: 1.4;
+  background: transparent;
+}
+
+.keyDelete {
+  background: transparent;
+  border-color: transparent;
+  font-size: var(--text-xl);
+  color: var(--color-text-muted);
+}
+
+.keyDigit {
+  font-size: var(--text-2xl);
+  font-weight: 300;
+  color: var(--color-text);
+  line-height: 1;
+  font-family: var(--font-sans);
+}
+
+.keyLetters {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: var(--color-text-subtle);
+  line-height: 1;
+  min-height: 10px;
+}
+
+/* ─── Éxito ───────────────────────────────────────────────────────────────── */
+.success {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 10, 10, 0.8);
+  font-size: 4rem;
+  color: #4ade80;
+  z-index: 50;
+  backdrop-filter: blur(8px);
+}

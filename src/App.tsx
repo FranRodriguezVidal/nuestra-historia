@@ -1,5 +1,7 @@
+import { useState } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
+import { PinPage } from './pages/PinPage';
 import { EntryPage } from './pages/EntryPage';
 import { HomePage } from './pages/HomePage';
 import { InstagramPage } from './pages/InstagramPage';
@@ -29,7 +31,6 @@ function AnimatedRoutes() {
         <Route path="/nosotros" element={<NosotrosPage />} />
         <Route path="/historia" element={<HistoriaPage />} />
         <Route path="/historia/:id" element={<ChapterPage />} />
-        {/* Fallback a portada */}
         <Route path="*" element={<EntryPage />} />
       </Routes>
     </AnimatePresence>
@@ -37,6 +38,19 @@ function AnimatedRoutes() {
 }
 
 export default function App() {
+  const [unlocked, setUnlocked] = useState(
+    () => sessionStorage.getItem('nh_unlocked') === '1',
+  );
+
+  const handleUnlock = () => {
+    sessionStorage.setItem('nh_unlocked', '1');
+    setUnlocked(true);
+  };
+
+  if (!unlocked) {
+    return <PinPage onUnlock={handleUnlock} />;
+  }
+
   return (
     <BrowserRouter>
       <AnimatedRoutes />
