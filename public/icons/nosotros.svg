@@ -1,0 +1,11 @@
+<!-- Heart / Nosotros iOS style -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="heart-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B9D"/>
+      <stop offset="100%" stop-color="#FF3366"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#heart-grad)"/>
+  <path d="M24 35s-13-8.35-13-16a8 8 0 0116 0 8 8 0 0116 0c0 7.65-13 16-13 16z" fill="white"/>
+</svg>

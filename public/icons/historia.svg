@@ -1,0 +1,22 @@
+<!-- Book / Historia iOS style -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="book-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9A96E"/>
+      <stop offset="100%" stop-color="#9B7A40"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#book-grad)"/>
+  <!-- Libro -->
+  <rect x="10" y="10" width="13" height="28" rx="2" fill="white" opacity="0.9"/>
+  <rect x="25" y="10" width="13" height="28" rx="2" fill="white" opacity="0.75"/>
+  <!-- Lomo del libro -->
+  <rect x="22" y="10" width="4" height="28" fill="#7A5A28"/>
+  <!-- Líneas -->
+  <line x1="13" y1="17" x2="20" y2="17" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="13" y1="21" x2="20" y2="21" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="13" y1="25" x2="20" y2="25" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="28" y1="17" x2="35" y2="17" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="28" y1="21" x2="35" y2="21" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="28" y1="25" x2="35" y2="25" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
