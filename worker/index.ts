@@ -3,12 +3,12 @@ import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 
 // Tipos de bindings de Cloudflare (ampliables con KV, D1, R2, etc.)
-type Env = {
-  ASSETS: Fetcher;
+interface Env {
+  ASSETS: { fetch: (req: Request) => Promise<Response> };
   // Añadir aquí futuros bindings:
   // COMMENTS_KV: KVNamespace;
   // DB: D1Database;
-};
+}
 
 const app = new Hono<{ Bindings: Env }>();
 

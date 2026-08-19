@@ -27,6 +27,7 @@
       "@worker/*": ["./worker/*"]
     }
   },
-  "include": ["src", "worker"],
-  "references": [{ "path": "./tsconfig.node.json" }]
+  "include": ["src", "worker", "api"],
+  "exclude": ["node_modules", "dist"]
 }
+

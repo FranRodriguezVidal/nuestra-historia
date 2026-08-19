@@ -1,6 +1,12 @@
-// Tipos compartidos para toda la aplicación
+// Tipos de la aplicación
 
 // ─── Capítulos ────────────────────────────────────────────────────────────────
+export interface ChapterTheme {
+  primaryColor?: string;
+  bgColor?: string;
+  fontFamily?: 'serif' | 'sans';
+}
+
 export interface Chapter {
   id: string;
   number: number;
