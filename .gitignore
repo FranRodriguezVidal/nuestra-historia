@@ -5,6 +5,9 @@ node_modules/
 dist/
 .output/
 
+# TypeScript build info
+*.tsbuildinfo
+
 # Variables de entorno — NUNCA subir
 .env
 .env.*
