@@ -1,0 +1,42 @@
+# Dependencias
+node_modules/
+
+# Build output
+dist/
+.output/
+
+# Variables de entorno — NUNCA subir
+.env
+.env.*
+!.env.example
+
+# Wrangler / Cloudflare
+.wrangler/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Imágenes y archivos personales — NO subir al repositorio
+public/images/*.jpg
+public/images/*.jpeg
+public/images/*.png
+public/images/*.webp
+public/images/*.heic
+public/audio/*.mp3
+public/audio/*.m4a
+public/audio/*.wav
+
+# Tests
+coverage/

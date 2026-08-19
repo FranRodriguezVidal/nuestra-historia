@@ -1,0 +1,132 @@
+.page {
+  position: relative;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+/* ─── Fondo ───────────────────────────────────────────────────────────────── */
+.bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.orb1 {
+  position: absolute;
+  width: min(60vw, 400px);
+  height: min(60vw, 400px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.25) 0%, transparent 70%);
+  top: -15%;
+  right: -15%;
+}
+
+.orb2 {
+  position: absolute;
+  width: min(50vw, 320px);
+  height: min(50vw, 320px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 160, 160, 0.2) 0%, transparent 70%);
+  bottom: -10%;
+  left: -10%;
+}
+
+/* ─── Contenido ───────────────────────────────────────────────────────────── */
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-8) var(--space-6);
+  max-width: 480px;
+  width: 100%;
+  gap: var(--space-10);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.eyebrow {
+  font-size: var(--text-xs);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-family: var(--font-sans);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 12vw, 5rem);
+  font-weight: 400;
+  color: var(--color-text);
+  line-height: 1.05;
+}
+
+.titleAccent {
+  color: var(--color-accent);
+  font-style: italic;
+}
+
+.subtitle {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  font-style: italic;
+  max-width: 300px;
+}
+
+/* ─── CTA ─────────────────────────────────────────────────────────────────── */
+.cta {
+  display: flex;
+  justify-content: center;
+}
+
+.enterButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-10);
+  background: var(--color-accent);
+  color: var(--color-bg);
+  border-radius: var(--radius-full);
+  font-size: var(--text-base);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(201, 169, 110, 0.25);
+  transition: opacity var(--transition-base);
+}
+
+.buttonArrow {
+  font-size: var(--text-xl);
+}
+
+/* ─── Decoración ──────────────────────────────────────────────────────────── */
+.decoration {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.decorLine {
+  display: block;
+  width: 3rem;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.decorHeart {
+  color: var(--color-rose);
+  font-size: var(--text-sm);
+}

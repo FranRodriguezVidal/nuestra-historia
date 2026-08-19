@@ -1,0 +1,521 @@
+/* Estilos compartidos para todas las secciones */
+
+/* ─── Layout base ─────────────────────────────────────────────────────────── */
+.page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Header de sección ───────────────────────────────────────────────────── */
+.sectionHeader {
+  padding: var(--space-6) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.back {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: var(--space-4);
+  transition: color var(--transition-fast);
+  display: block;
+}
+
+.back:hover {
+  color: var(--color-accent);
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.sectionIcon {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-2);
+  display: block;
+}
+
+.sectionTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-3xl);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.sectionDesc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* ─── Contenido ───────────────────────────────────────────────────────────── */
+.content {
+  flex: 1;
+  padding: var(--space-6) var(--space-5) var(--space-12);
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* ─── Instagram ───────────────────────────────────────────────────────────── */
+.igGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+}
+
+.igPost {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.igPost img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.igPost:hover img {
+  transform: scale(1.05);
+}
+
+.igOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-3);
+  transition: background var(--transition-base);
+}
+
+.igPost:hover .igOverlay {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.igLikes {
+  color: white;
+  font-size: var(--text-sm);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.igPost:hover .igLikes {
+  opacity: 1;
+}
+
+.igPosts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.igCard {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.igCardImage {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.igCardBody {
+  padding: var(--space-4);
+}
+
+.igCaption {
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  line-height: 1.6;
+  margin-bottom: var(--space-3);
+}
+
+.igMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.igDate {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+}
+
+.igLikesSmall {
+  font-size: var(--text-xs);
+  color: var(--color-rose);
+}
+
+/* ─── WhatsApp ────────────────────────────────────────────────────────────── */
+.chatNote {
+  background: var(--color-accent-soft);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.chatDate {
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+  padding: var(--space-3) 0;
+}
+
+.bubble {
+  display: flex;
+  flex-direction: column;
+  max-width: 80%;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+}
+
+.bubbleMe {
+  align-self: flex-end;
+  background: var(--color-accent-soft);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-bottom-right-radius: var(--space-1);
+}
+
+.bubbleThem {
+  align-self: flex-start;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-bottom-left-radius: var(--space-1);
+}
+
+.bubbleText {
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.bubbleTime {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+  align-self: flex-end;
+  margin-top: var(--space-1);
+}
+
+/* ─── Galería ─────────────────────────────────────────────────────────────── */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+}
+
+.galleryItem {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: var(--color-surface);
+}
+
+.galleryItem img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.galleryItem:hover img {
+  transform: scale(1.05);
+}
+
+.galleryCaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.6));
+  color: white;
+  font-size: var(--text-xs);
+  padding: var(--space-4) var(--space-2) var(--space-2);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.galleryItem:hover .galleryCaption {
+  opacity: 1;
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+}
+
+.lightboxContent {
+  position: relative;
+  max-width: min(90vw, 600px);
+  width: 100%;
+}
+
+.lightboxContent img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+.lightboxCaption {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.8);
+  text-align: center;
+}
+
+.lightboxDate {
+  font-size: var(--text-xs);
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  margin-top: var(--space-1);
+}
+
+.lightboxClose {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: var(--text-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+/* ─── Twitter ─────────────────────────────────────────────────────────────── */
+.tweets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.tweet {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.tweetHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.tweetAvatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: var(--color-surface);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.tweetName {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.tweetHandle {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+}
+
+.tweetText {
+  font-size: var(--text-base);
+  color: var(--color-text);
+  line-height: 1.6;
+  margin-bottom: var(--space-4);
+}
+
+.tweetFooter {
+  display: flex;
+  gap: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+}
+
+.tweetDate {
+  flex: 1;
+}
+
+.tweetStat {
+  color: var(--color-text-muted);
+}
+
+/* ─── Música ──────────────────────────────────────────────────────────────── */
+.songs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.songCard {
+  display: flex;
+  gap: var(--space-4);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  align-items: flex-start;
+}
+
+.songCover {
+  width: 5rem;
+  height: 5rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.songCover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.songCoverPlaceholder {
+  font-size: var(--text-3xl);
+}
+
+.songInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.songTitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-1);
+}
+
+.songArtist {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+}
+
+.songWhy {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.songNote {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  font-style: italic;
+}
+
+/* ─── Notas ───────────────────────────────────────────────────────────────── */
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.noteCard {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.noteCard:hover {
+  border-color: var(--color-border-hover);
+  box-shadow: var(--shadow-sm);
+}
+
+.noteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-3);
+  gap: var(--space-3);
+}
+
+.noteTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.noteDate {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+  flex-shrink: 0;
+}
+
+.noteContent {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.notePhoto {
+  margin-top: var(--space-4);
+  width: 100%;
+  border-radius: var(--radius-md);
+}

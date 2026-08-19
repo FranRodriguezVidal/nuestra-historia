@@ -1,0 +1,27 @@
+{
+  // Nombre del Worker en Cloudflare
+  "name": "nuestra-historia",
+
+  // Punto de entrada del Worker (backend)
+  "main": "worker/index.ts",
+
+  // Fecha de compatibilidad — usar fecha actual para nuevos proyectos
+  "compatibility_date": "2025-08-19",
+
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Assets estáticos del frontend (build de Vite)
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+
+    // SPA: cualquier ruta no encontrada sirve index.html
+    "not_found_handling": "single-page-application",
+
+    // Las rutas /api/* pasan primero por el Worker
+    "run_worker_first": ["/api/*"]
+  }
+
+  // Para desplegar, ejecuta: npm run deploy
+  // Para conectar a tu cuenta de Cloudflare: wrangler login
+}
