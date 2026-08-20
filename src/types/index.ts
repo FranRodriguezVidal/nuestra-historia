@@ -100,7 +100,9 @@ export interface Song {
   title: string;
   artist: string;
   coverSrc?: string;
-  why: string;
+  date?: string;
+  duration?: string;
+  audioSrc?: string;
   note?: string;
 }
 

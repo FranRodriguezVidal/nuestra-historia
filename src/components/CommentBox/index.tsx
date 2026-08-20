@@ -43,7 +43,7 @@ export function CommentBox({ prompt, onSubmit }: Props) {
             className={styles.textarea}
             value={text}
             onChange={(e) => setText(e.target.value)}
-            placeholder="Escribe aquí..."
+            placeholder="comentari1"
             rows={3}
             maxLength={500}
           />

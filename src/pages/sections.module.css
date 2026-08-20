@@ -409,12 +409,19 @@
   height: 2.5rem;
   background: var(--color-surface);
   border-radius: 50%;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: var(--text-sm);
   border: 1px solid var(--color-border);
   flex-shrink: 0;
+}
+
+.tweetAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .tweetName {
@@ -450,11 +457,115 @@
   color: var(--color-text-muted);
 }
 
+.tweetComments {
+  margin-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-4);
+}
+
+.commentList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.commentItem {
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+}
+
+.commentForm {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.commentInput {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  padding: 0.8rem 0.9rem;
+  font-size: var(--text-sm);
+}
+
+.commentInput:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.commentButton {
+  flex-shrink: 0;
+  border: none;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: white;
+  border-radius: var(--radius-md);
+  padding: 0.8rem 1.1rem;
+  min-width: 7rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.commentButton:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.commentError {
+  margin-top: var(--space-2);
+  color: #fca5a5;
+  font-size: var(--text-xs);
+}
+
 /* ─── Música ──────────────────────────────────────────────────────────────── */
+.musicShell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding-bottom: 7rem;
+}
+
+.musicSearchBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.03));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.musicSearchIcon {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.musicSearchBar input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  outline: none;
+}
+
+.musicSearchBar input::placeholder {
+  color: var(--color-text-subtle);
+}
+
 .songs {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--space-3);
 }
 
 .songCard {
@@ -485,33 +596,44 @@
   object-fit: cover;
 }
 
-.songCoverPlaceholder {
-  font-size: var(--text-3xl);
-}
-
 .songInfo {
   flex: 1;
   min-width: 0;
 }
 
+.songHeaderRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.songNumber {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+  min-width: 1.6rem;
+}
+
 .songTitle {
   font-family: var(--font-sans);
   font-size: var(--text-base);
-  font-weight: 600;
+  font-weight: 700;
   color: var(--color-text);
-  margin-bottom: var(--space-1);
+  margin: 0;
 }
 
 .songArtist {
   font-size: var(--text-sm);
   color: var(--color-text-muted);
-  margin-bottom: var(--space-3);
+  margin: 0.2rem 0 0;
 }
 
-.songWhy {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.5;
+.songMetaRow {
+  display: flex;
+  gap: var(--space-3);
+  color: var(--color-text-subtle);
+  font-size: var(--text-xs);
+  margin-bottom: var(--space-2);
 }
 
 .songNote {
@@ -519,6 +641,216 @@
   font-size: var(--text-sm);
   color: var(--color-accent);
   font-style: italic;
+  margin-bottom: 0;
+}
+
+.songPlayerWrap {
+  margin-top: var(--space-3);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: fit-content;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+}
+
+.songPlayerButton {
+  width: 2.2rem;
+  height: 2.2rem;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1db954, #14833b);
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(29, 185, 84, 0.28);
+}
+
+.songPlayerLabel {
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.songPlayerDuration {
+  color: var(--color-text-subtle);
+  font-size: var(--text-xs);
+}
+
+.songAudio {
+  width: min(100%, 260px);
+  max-width: 100%;
+}
+
+.songSelectorList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.songSelectorButton {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: rgba(255,255,255,0.02);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.songSelectorButtonActive {
+  border-color: rgba(29,185,84,0.7);
+  background: rgba(29,185,84,0.08);
+}
+
+.songSelectorButton span {
+  font-weight: 600;
+}
+
+.songSelectorButton small {
+  color: var(--color-text-subtle);
+}
+
+.dedicationBox {
+  margin-top: var(--space-3);
+}
+
+.dedicationBox textarea {
+  width: 100%;
+  min-height: 88px;
+  resize: vertical;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: rgba(255,255,255,0.02);
+  color: var(--color-text);
+  padding: 0.8rem 0.9rem;
+  font: inherit;
+}
+
+.dedicationBox textarea::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.musicActionRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-3);
+}
+
+.musicActionButton {
+  border: none;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #1db954, #14833b);
+  color: white;
+  font-weight: 600;
+  padding: 0.7rem 1.1rem;
+  cursor: pointer;
+}
+
+.musicActionButton:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.songSelectedSummary {
+  margin-top: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  color: var(--color-text);
+}
+
+.songSelectedSummary span {
+  color: var(--color-text-subtle);
+  font-size: var(--text-sm);
+}
+
+.fixedPlayerBar {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  transform: translateX(-50%);
+  width: min(92vw, 760px);
+  z-index: 30;
+  background: rgba(15, 15, 17, 0.92);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  box-shadow: 0 16px 50px rgba(0,0,0,0.38);
+  backdrop-filter: blur(12px);
+}
+
+.fixedPlayerInner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.75rem 0.9rem;
+}
+
+.fixedPlayerCover {
+  width: 3.1rem;
+  height: 3.1rem;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+.fixedPlayerCover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fixedPlayerInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.fixedPlayerInfo strong {
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fixedPlayerInfo span {
+  color: var(--color-text-subtle);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fixedPlayerButton {
+  width: 2.7rem;
+  height: 2.7rem;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1db954, #14833b);
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(29, 185, 84, 0.35);
+  flex-shrink: 0;
+}
+
+.fixedPlayerAudio {
+  width: min(40vw, 280px);
+  max-width: 100%;
+  display: none;
 }
 
 /* ─── Notas ───────────────────────────────────────────────────────────────── */

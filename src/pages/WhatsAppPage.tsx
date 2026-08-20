@@ -12,18 +12,19 @@ const MESSAGES = [
   { id: '3', from: 'them', text: 'jajaj, bueno si un poco', time: '18:45', date: '' },
   { id: '4', from: 'me', text: 'anda anda tira de paseo', time: '18:46', date: '' },
   { id: '5', from: 'them', text: 'Evidente no voy a copiar y pegar toda la conversación, pero si te dire algunas palabrillas, bueno varios parrafos', time: '18:47', date: '' },
-  { id: '6', from: 'me', text: 'joer por si que esta largo el texto', time: '18:49', date: '' },
+  { id: '6', from: 'them', text: 'Escribiendo...', time: '18:48', date: '' },
+  { id: '7', from: 'me', text: 'joer por si que esta largo el texto', time: '18:49', date: '' },
   {
-    id: '7',
+    id: '8 ',
     from: 'them',
     text: 'Aquí, en esos casi 6 años, ese chat literalmente es un libro, lleno de todo tipo de cosas, incluso secretos de otra persona que nos podrían meter en la cárcel, nah, algunas cosillas que hemos pasado como por ejemplo criticar, contar chismes, pero bueno, lo importante es que hemos encajado las cosas y muchas historias, en la buena y en la mala.',
     time: '18:52',
     date: 'Un poco después ',
   },
-  { id: '8', from: 'them', text: 'Además, también en este mensaje quiero agradecerte esos 5 o 6 años o incluso más, hemos pasado muchísimas cosas, obviamente quiero agradecerte por estos años que has estado apoyándome, incluso se podría decir protegiéndome, hiciste cosas por mí (No olvidaré lo de Rivas, me has sorprendido y las cosas que has hecho por mí), sé que me dijiste que eres una chica difícil y te cuesta mucho mostrar el cariño o expresar algo así, pero con el tiempo te entiendo, sé cuándo me muestras el cariño, también agradezco cuando estoy mal y siempre estás ahí pendiente cuando estabas lidiando con varias cosas, de verdad eres una gran persona ❤️', time: '18:53', date: '' },
-  { id: '9', from: 'them', text: 'No olvidaré los buenos momentos que hemos pasado, por ejemplo Cercedilla, en La Gavia (perdón, éramos casi algo), pero te diré momentos que hemos compartido, como por ejemplo tu cumpleaños sorpresa, Parque de Atracciones, 100 Montaditos, da igual si estamos solos o con amigos, contigo siempre me lo paso muy bien, aunque los últimos días no fueron tan bien, pero asumo que es mi culpa por no poner bien el humor y espero que podamos compartir más momentos contigo, contigo siempre aprendo muchas cosas, cada día aprendo más, me das muchas lecciones, broncas bien merecidas, sin ti podría ser otra persona o distinta, obviamente me queda mucho por mejorar, y gracias por todo', time: '18:56', date: '' },
-  { id: '10', from: 'me', text: 'joder vaya textazo, me da pereza leer eh', time: '18:59', date: '' },
-  { id: '11', from: 'them', text: 'jajaja bueno, espero que te guste, ah y no me olvido de las videollamadas que hacíamos, de verdad en algunas videollamadas habíamos llegado a hablar conversaciones profundas pero bonitas jejej', time: '19:00', date: '' },
+  { id: '9', from: 'them', text: 'Además, también en este mensaje quiero agradecerte esos 5 o 6 años o incluso más, hemos pasado muchísimas cosas, obviamente quiero agradecerte por estos años que has estado apoyándome, incluso se podría decir protegiéndome, hiciste cosas por mí (No olvidaré lo de Rivas, me has sorprendido y las cosas que has hecho por mí), sé que me dijiste que eres una chica difícil y te cuesta mucho mostrar el cariño o expresar algo así, pero con el tiempo te entiendo, sé cuándo me muestras el cariño, también agradezco cuando estoy mal y siempre estás ahí pendiente cuando estabas lidiando con varias cosas, de verdad eres una gran persona ❤️', time: '18:53', date: '' },
+  { id: '10', from: 'them', text: 'No olvidaré los buenos momentos que hemos pasado, por ejemplo Cercedilla, en La Gavia (perdón, éramos casi algo), pero te diré momentos que hemos compartido, como por ejemplo tu cumpleaños sorpresa, Parque de Atracciones, 100 Montaditos, da igual si estamos solos o con amigos, contigo siempre me lo paso muy bien, aunque los últimos días no fueron tan bien, pero asumo que es mi culpa por no poner bien el humor y espero que podamos compartir más momentos contigo, contigo siempre aprendo muchas cosas, cada día aprendo más, me das muchas lecciones, broncas bien merecidas, sin ti podría ser otra persona o distinta, obviamente me queda mucho por mejorar, y gracias por todo', time: '18:56', date: '' },
+  { id: '11', from: 'me', text: 'joder vaya textazo, me da pereza leer eh', time: '18:59', date: '' },
+  { id: '12', from: 'them', text: 'jajaja bueno, espero que te guste, ah y no me olvido de las videollamadas que hacíamos, de verdad en algunas videollamadas habíamos llegado a hablar conversaciones profundas pero bonitas jejej', time: '19:00', date: '' },
 ];
 
 export function WhatsAppPage() {
