@@ -1,12 +1,55 @@
 // Sección Notas
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { PageTransition } from '../components/PageTransition';
+import { api } from '../services/api';
 import { SAMPLE_NOTES } from '../utils/content';
 import styles from './sections.module.css';
 
 export function NotasPage() {
   const navigate = useNavigate();
+  const [draftNote, setDraftNote] = useState('');
+  const [savedNotes, setSavedNotes] = useState<string[]>([]);
+  const [savingNote, setSavingNote] = useState(false);
+  const [noteError, setNoteError] = useState<string | null>(null);
+  const [vote, setVote] = useState<string | null>(null);
+  const [voteSending, setVoteSending] = useState(false);
+  const [voteError, setVoteError] = useState<string | null>(null);
+
+  const handleSaveNote = async () => {
+    const value = draftNote.trim();
+    if (!value || savingNote) return;
+
+    setSavingNote(true);
+    setNoteError(null);
+
+    try {
+      await api.sendComment({ sectionId: 'notas', text: value });
+      setSavedNotes((current) => [value, ...current]);
+      setDraftNote('');
+    } catch (error) {
+      setNoteError(error instanceof Error ? error.message : 'No se pudo guardar la nota.');
+    } finally {
+      setSavingNote(false);
+    }
+  };
+
+  const handleVote = async (optionId: string) => {
+    if (vote || voteSending) return;
+
+    setVoteSending(true);
+    setVoteError(null);
+
+    try {
+      await api.sendVote({ questionId: 'pagina-notas-gustado', optionId });
+      setVote(optionId);
+    } catch (error) {
+      setVoteError(error instanceof Error ? error.message : 'No se pudo guardar la respuesta.');
+    } finally {
+      setVoteSending(false);
+    }
+  };
 
   return (
     <PageTransition>
@@ -38,12 +81,105 @@ export function NotasPage() {
                   <h3 className={styles.noteTitle}>{note.title}</h3>
                   <span className={styles.noteDate}>{note.date}</span>
                 </div>
-                <p className={styles.noteContent}>{note.content}</p>
+
+                <div className={styles.noteContentBlock}>
+                  {note.content.split('\n\n').map((paragraph, paragraphIndex) => (
+                    <p key={`${note.id}-${paragraphIndex}`} className={styles.noteContent}>
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+
                 {note.photo && (
                   <img src={note.photo} alt="Foto de la nota" className={styles.notePhoto} />
                 )}
               </motion.article>
             ))}
+
+            <motion.article
+              className={styles.noteCard}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4 }}
+            >
+              <div className={styles.noteHeader}>
+                <h3 className={styles.noteTitle}>Nota nueva</h3>
+                <span className={styles.noteDate}>Escribe tú</span>
+              </div>
+
+              <div className={styles.noteWriteBox}>
+                <textarea
+                  value={draftNote}
+                  onChange={(event) => {
+                    setDraftNote(event.target.value);
+                    setNoteError(null);
+                  }}
+                  placeholder="Escribe aquí tu nota, recuerdo o lo que quieras decirle..."
+                  rows={5}
+                />
+                <div className={styles.noteSubmitRow}>
+                  <button
+                    type="button"
+                    className={styles.noteSubmitButton}
+                    onClick={() => void handleSaveNote()}
+                    disabled={!draftNote.trim() || savingNote}
+                  >
+                    {savingNote ? 'Guardando...' : 'Guardar nota'}
+                  </button>
+                </div>
+                {noteError && <p className={styles.commentError}>{noteError}</p>}
+              </div>
+
+              {savedNotes.length > 0 && (
+                <div className={styles.commentList}>
+                  {savedNotes.map((entry, index) => (
+                    <motion.div
+                      key={`saved-note-${index}`}
+                      className={styles.commentItem}
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.25 }}
+                    >
+                      {entry}
+                    </motion.div>
+                  ))}
+                </div>
+              )}
+            </motion.article>
+
+            <motion.article
+              className={styles.noteCard}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+            >
+              <div className={styles.noteHeader}>
+                <h3 className={styles.noteTitle}>¿Te ha gustado la página?</h3>
+                <span className={styles.noteDate}>Vota</span>
+              </div>
+
+              <div className={styles.voteRow}>
+                {[
+                  { id: 'si', label: 'Sí' },
+                  { id: 'no', label: 'No' },
+                ].map((option) => (
+                  <button
+                    key={option.id}
+                    type="button"
+                    className={`${styles.voteButton} ${vote === option.id ? styles.voteButtonActive : ''}`}
+                    onClick={() => void handleVote(option.id)}
+                    disabled={voteSending || !!vote}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+
+              {vote && <p className={styles.voteThanks}>¡Gracias por tu voto! ✨</p>}
+              {voteError && <p className={styles.commentError}>{voteError}</p>}
+            </motion.article>
           </div>
         </main>
       </div>

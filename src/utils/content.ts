@@ -220,17 +220,52 @@ export const SAMPLE_SONGS: Song[] = [
 
 export const SAMPLE_NOTES: Note[] = [
   {
-    id: 'note-1',
-    title: 'Lo que siento',
+    id: 'note-24-07-26',
+    title: 'Carta para Lucía',
     content:
-      'Esta es una nota placeholder. Aquí escribirás lo que sientes, tus pensamientos y recuerdos. Sustitúyela por tu texto real cuando llegue el momento.',
-    date: '2024-01-15',
+      'Hola luuuchii o amor, más bien a la única persona que diría miles apodos como mi tesoro, mi reina, mi jefa, o sea resumiendo mi todo. Eres una persona muy importante para mí, mi pilar fundamental, una de mis pilares que sostiene mi vida. Sin ti caería en pedazos, como ahora está agrietados por el error que hice.\n\nMe arrepiento muchísimo. Si tuviera una opción para retroceder el tiempo, solo una vez, lo haría para evitar ese momento. Cada día pienso en eso. Conmigo te sientes súper feliz, súper cómodo, súper seguro, hasta que me encanta. Yo sé que no debería haberlo hecho. Me encanta que sepas si estoy bien, mal o rayado, porque contigo me siento muy real.\n\nEstos 5 años me han dado lecciones que no olvidaré. Para mí eres una referencia, una admiración. Me encanta cómo me tratas, tu paciencia infinita, incluso en aquel momento que nos vimos por primera vez y yo contesté mal la pregunta.\n\nSé que estás muy dolida. Sé que mi principal fallo fue la confianza. He destrozado algo importante. Después de todo eso, acabo destrozando también mi sentimiento. Yo estoy muy enamorado. Te rogaría mil veces, incluso me arrodillo. Sé que me dijiste que hablaremos y que no hay nada que hablar.\n\nTengo deseos de hablarte, de contarte todo lo que siento, de decirte que cada día pienso en esos errores que pude evitar. También pienso en el momento en el que me lié con otras personas, y eso me sigue doliendo tanto como a ti. Estoy dispuesto a pagarlo, a estar ahí siempre, a cumplir lo que haga falta. Eres muy importante para mí. Yo quiero cuidarte, estar a tu lado en las malas y en las buenas, y demostrarte que podemos seguir siendo una buena pareja, como nos dijo Hugo y Mert.\n\nPerdóname. Vuelvo a repetir: dame otra oportunidad, una segunda oportunidad, para ti quizá sea una tercera; sé que no es la vencida, pero yo lo seguiría intentando porque te quiero mucho.\n\nPD: no te hagas la dura, porfi.',
+    date: '24/7/26',
   },
   {
-    id: 'note-2',
-    title: 'Un pensamiento',
+    id: 'note-4-07-26',
+    title: 'Último empujón',
     content:
-      'Otra nota de ejemplo. El espacio es tuyo para escribir lo que quieras recordar.',
-    date: '2024-02-14',
+      'Hola Lucía, tú sabes que no soy de esos chicos que se rinde fácilmente. Repito: por mis huevos, se puede. Lucia, te pido un último empujón. Estamos haciendo bien; más bien tú lo estás haciendo de puta madre. Yo cometí el error, fui estúpido, gilipollas, débil, cobarde. Me gustaría que me dieras la última oportunidad, la tercera es la vencida. De verdad, seré más maduro, no voy a estar más rayado. Te lo prometo.\n\nPor favor, dame otra oportunidad. Te lo suplico de rodilla. Tú y yo sabemos que tenemos una relación diferente, muy bonita y rara. Sé que te he hecho daño y que la confianza está en números rojos. Por favor, intentemos. Te prometo que cambiaré por ti. Lo haré todo por ti, sin que te sientas obligada. Sé que te he decepcionado, que te has sentido tonta por darme otra oportunidad. Pero la tercera vale mucho oro.\n\nQuiero que el mes de julio sea el mejor de nuestras vidas. Yo jamás te mentiría, lo sabes todo. Me conoces perfectamente. Aún más, sé que no puedo vernos separados. De verdad, siento que estamos destinados. Solo tú tienes que intentar; yo me encargo de cambiarme todo, yo lo arreglo, yo haré todo. Tú sólo intenta. Sin ninguna confianza, soy yo el que tiene que pagar todos los errores. Estaré cuidándote. Además me he sentido muy dolido y arrepentido. Te confesé después de cagarla, y espero poder cumplir entre la comunicación, la sinceridad y la confianza.\n\nLucía, porfa, dame otra oportunidad. Piénsalo bien, te quiero mucho. Yo quiero hacerlo bien. De verdad, jamás te oculto nada. Lo siento de verdad. Da-me otra oportunidad.',
+    date: '4/7/26',
+  },
+  {
+    id: 'note-30-06-26',
+    title: 'Textaco',
+    content:
+      'Hola amor, ya sabes que a veces suelo hacer textos largos. Quería responder pero antes de hacerlo quería pensármelo muy bien y me dormí. Me sentía mal, cansado y con sueño. Ahora mismo sigo viajando y nos faltan 7-8 paradas por delante, posiblemente 2-3 horas más.\n\nPerdón por hacerte perdonar por segunda vez. Dijiste que caigo en la presión, no solo de Ágata, sino también de sus amigos Matthew y Laura. Menos mal que Ondrej no estaba dentro del plan que estaba intentando montar para follar. En la última noche me huía de ese tema, porque no para de decirme “has comprado los preservativos” y tal. Si quieres puedes preguntarle a Kevin, no te va a mentir; todo estaba planeado para que yo cayera.\n\nTú me dijiste que caigo fácil en la presión. Yo estaba muy cansado; de verdad fue un gran error. Me dijiste que no somos nada y yo quería pensármelo: “si tú y yo fuéramos novios no habría pasado, porque me sentiría más fuerte y podría decir que no”. Pero claro, ahora no somos novios, y obviamente quiero que lo seamos. Entiendo que tenemos que ir poco a poco y que no he cuidado bien la confianza. Tendré que recuperarla sí o sí por mis huevos.\n\nLo siento y quiero volver a intentarlo. Te agradezco un montón que hayamos intentado una y otra vez hasta miles de veces. Ahora me gustaría mucho, de verdad, poder quedar de vez en cuando, dándote el espacio y las cosas necesarias, sin presiones. Te lo digo con sinceridad: quiero que seas mi novia ya. Sé que estamos en proceso y a veces me siento inseguro, pero yo no quiero. Sabes de sobra que confío en ti y me encanta cómo me cuidas. Quiero que sigamos así. Espero que no hayas sentido una carga más ni una atención exagerada en los últimos meses.\n\nEstoy dispuesto a cuidarte y a todo. Quiero verte feliz. Lo siento, soy un niñato, infiel e inútil. No me merezco tanto, y soy muy estúpido a la hora de tomar decisiones. Perdóname de verdad.',
+    date: '30/6/26',
+  },
+  {
+    id: 'note-07-05-26',
+    title: 'Ánimos',
+    content:
+      'Hola Lucía, seguramente cuando vayas a leer esto dirás “buenooo ya estamos Fran, el cartitas”. Sé que te da pereza leer un texto largo, pero merece la pena. Solo vengo a decirte una cosa: sé que este mes va a ser muy intenso para ti y que vas a estar “desaparecida” y lo entiendo. Es normal. Quiero que te sientas un apoyo más; ojalá pudiera desearte suerte cada examen, pero no sé si te va a gustar porque te sientes agobiada y con presión.\n\nSimplemente voy a estar aquí apoyándote. Si después de algún examen quieres hablar, comentar, explotar o soltar barbaridades, lo que sea, estaré ahí. No sé si te parece bien que un día después de un examen vaya a verte, te dé algo de comer y me pires. Que te vaya muy bien el último día de clase y mucha suerte en esos exámenes. Voy a estar ahí siempre.',
+    date: '7/5/26',
+  },
+  {
+    id: 'note-09-04-26',
+    title: 'Cumple',
+    content:
+      'Muchas felicidades. Creo que ya me conoces, no te felicitaría así de forma, pero me gustaría agradecerte con un resumencito porque soy capaz de hacerte una carta. Puede que el texto exprese poco, pero con voz o LSE expresaría más.\n\nTe agradezco mucho por las cosas que me haces. Parece poco, pero son muchas cosas. No solo por mí, también por todo lo demás. He visto que has hecho muchas cosas a cambio de nada y eso demuestra que tienes un gran corazón, aunque te vea cabezona o con mala leche. Pero en el fondo te queremos.\n\nTambién te agradezco que estés ahí ayudando cuando estás mal, estuviste siempre ahí aguantándome. De verdad, no cambies nunca, por favor. Me haces feliz, me haces reír, sabes cuando miento, me conoces de sobra. Gracias por sentirme o hacerme seguro.\n\nSé que me enrollo mucho, resumiendo: gracias por todo de verdad, quiero y voy a estar a tu lado. Voy a apoyar tus decisiones, tus objetivos y tus sueños. Espero seguir siendo tu compañero de viaje aunque discutamos o pase algo. Siempre voy a estar ahí, en las malas y en las buenas. Ya que estás en una parte de mi corazón.\n\nY siento por insistir sobre el regalo personal. Dímelo que quieres, porque te lo mereces. Eres una chica increíble, no hay igual en este mundo. Te quiero.',
+    date: '9/4/26',
+  },
+  {
+    id: 'note-14-04-25',
+    title: 'Para Lucía',
+    content:
+      'Hola Lucía, probablemente te dé pereza leer este textazo tan largo, pero esta vez es básicamente para darte las gracias. En algún momento ya te habré dado las gracias, pero aun así quería hacerlo de nuevo.\n\nPuedo decirte que eres una persona muy importante para mí. Aunque parezca mentira, has sido tú quien me ha enseñado muchas cosas, tanto buenas como malas, lecciones valiosas que me han marcado. También podría decir que fuiste la persona que más tiempo me gustó y, en algún momento, incluso llegué a enamorarme de ti.\n\nEs verdad que en algunos momentos te hice daño y llegué a decepcionarte. No supe valorar ni aprovechar las oportunidades que me diste. Sé que no merezco que me las vuelvas a dar, pero aun así siento que debo esforzarme por recuperar esa oportunidad. Te pido perdón por el daño que causé cuando no supe valorar lo que tenía.\n\nTambién sé que muchas de mis acciones no estuvieron a la altura, nada que ver con las tuyas. Eso también pudo haberte decepcionado, y reconozco que no cumplí con el compromiso que teníamos. Además, sé que eres una persona complicada a veces, y lo digo con cariño, pero eso no importa. Quiero que sepas que siempre estaré ahí para apoyarte, para estar a tu lado cuando me necesites.\n\nY es que tú estuviste ahí para mí cuando más lo necesitaba. Gracias por todos estos años en los que estuvimos charlando. Me gustaría decirte que nuestra conversación siempre ha sido especial, diferente a cualquier otra. Hubo momentos en los que compartimos una confianza enorme. Gracias a ti, incluso llegué a experimentar cosas que no se deberían.\n\nA pesar de las discusiones, siempre acabamos resolviéndolo. Sabemos que aunque pasen días o semanas sin hablar, al final algo nos empuja a volver a conversar. Hay algo que no nos deja estar mucho tiempo sin hablarnos.\n\nPor eso, gracias a ti una y mil veces por aguantar mis tonterías, mis mensajes, mis bromas y mi presencia. Al final eres tú quien me ha dado tantas lecciones y me ha enseñado lo que es la paciencia.\n\nTambién quiero pedirte un favor: me encantaría que nuestra relación, sea la que sea, tuviera unas pequeñas normas: respeto, comunicación y sinceridad. Y que si alguna vez escucho algo sobre ti, venga directamente a preguntártelo a ti, sin involucrar a terceros.\n\nGracias por ser como eres. Gracias por mostrarnos tal cual. Obviamente, quiero seguir siendo amigos. Y bueno, más que amigos también podría ser. Pero para eso, que sea lo que surja. Y el amor… esa mierda maravillosa.\n\nTe aprecio muchísimo. Me cuesta decirlo, pero… te quiero. Y de corazón, espero poder darte un abrazo sincero algún día.',
+    date: '14/4/25',
+  },
+  {
+    id: 'note-planes',
+    title: 'Planes (compartido con Lucía)',
+    content:
+      '• Ver atardecer\n• Cenar\n• Desayunar juntos\n• Dormir juntos\n• Viajar / escapada\n• Ver una película juntos\n• Su pulsera\n• Funda\n• Comprar su collar\n• Picnic sorpresa\n• Ir al cine\n• Cocinar juntos\n• Meses de comida extranjera\n• Feria\n• Ir a tiendas y pillar un libro para ella\n• Fotomatón\n• Helados kalua\n• Paseo nocturno\n• Ir al mejorada\n• Acompañar a la uni\n• Comer mariscos\n• Pijamas conjuntados\n• TikToks juntos',
+    date: 'Planes',
   },
 ];

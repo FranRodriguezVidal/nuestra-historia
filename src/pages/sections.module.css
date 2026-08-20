@@ -894,10 +894,88 @@
   flex-shrink: 0;
 }
 
+.noteContentBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
 .noteContent {
   font-size: var(--text-sm);
   color: var(--color-text-muted);
   line-height: 1.7;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.noteWriteBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.noteWriteBox textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  border: 1px solid var(--color-border);
+  background: rgba(255,255,255,0.02);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 0.95rem;
+  font: inherit;
+}
+
+.noteWriteBox textarea::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.noteSubmitRow {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.noteSubmitButton {
+  border: none;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: white;
+  font-weight: 600;
+  padding: 0.8rem 1.1rem;
+  cursor: pointer;
+}
+
+.noteSubmitButton:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.voteRow {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.voteButton {
+  flex: 1;
+  border: 1px solid var(--color-border);
+  background: rgba(255,255,255,0.02);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.voteButtonActive {
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  border-color: transparent;
+}
+
+.voteThanks {
+  margin-top: var(--space-3);
+  color: #fcd34d;
+  font-size: var(--text-sm);
 }
 
 .notePhoto {
