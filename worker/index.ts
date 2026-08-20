@@ -16,6 +16,7 @@ interface KVBinding {
 interface Env {
   ASSETS: { fetch: (req: Request) => Promise<Response> };
   RESPONSES_KV: KVBinding;
+  RESPONSES_PIN: string;
   // Añadir aquí futuros bindings:
   // COMMENTS_KV: KVNamespace;
   // DB: D1Database;
@@ -146,6 +147,11 @@ app.post('/api/comments', async (c) => {
 
 // ─── /api/responses ───────────────────────────────────────────────────────────
 app.get('/api/responses', async (c) => {
+  const providedPin = c.req.header('x-responses-pin');
+  if (!providedPin || providedPin !== c.env.RESPONSES_PIN) {
+    return c.json({ success: false, error: 'PIN no válido' }, 401);
+  }
+
   const sectionId = c.req.query('sectionId');
   const listed = await c.env.RESPONSES_KV.list({ prefix: 'response:', limit: 1000 });
   const rawEntries = await Promise.all(

@@ -147,10 +147,6 @@ export function InstagramPage() {
             prompt="Déjame tu opinión o comentario final de esta historia."
             onSubmit={handleFinalComment}
           />
-
-          <button className={styles.viewResponsesButton} onClick={() => navigate('/respuestas')}>
-            Ver respuestas guardadas
-          </button>
         </main>
       </div>
     </PageTransition>

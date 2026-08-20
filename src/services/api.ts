@@ -43,7 +43,7 @@ export const api = {
       body: JSON.stringify(payload),
     }),
 
-  getResponses: (sectionId?: string) =>
+  getResponses: (pin: string, sectionId?: string) =>
     request<{ success: boolean; data: Array<{
       id: string;
       type: 'vote' | 'comment';
@@ -52,5 +52,10 @@ export const api = {
       optionId?: string;
       text?: string;
       createdAt: string;
-    }> }>(`/responses${sectionId ? `?sectionId=${encodeURIComponent(sectionId)}` : ''}`),
+    }> }>(`/responses${sectionId ? `?sectionId=${encodeURIComponent(sectionId)}` : ''}`, {
+      headers: {
+        'Content-Type': 'application/json',
+        'x-responses-pin': pin,
+      },
+    }),
 };

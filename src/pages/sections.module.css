@@ -83,6 +83,30 @@
   background: var(--color-bg-card-hover);
 }
 
+.pinForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.pinInput {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm);
+}
+
+.pinInput:focus {
+  outline: none;
+  border-color: var(--color-border-hover);
+}
+
 /* ─── Contenido ───────────────────────────────────────────────────────────── */
 .content {
   flex: 1;

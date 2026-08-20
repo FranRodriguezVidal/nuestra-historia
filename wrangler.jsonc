@@ -17,6 +17,10 @@
     }
   ],
 
+  "vars": {
+    "RESPONSES_PIN": "secreto123"
+  },
+
   // Assets estáticos del frontend (build de Vite)
   "assets": {
     "directory": "./dist",

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { PageTransition } from '../components/PageTransition';
 import { api } from '../services/api';
@@ -17,14 +17,34 @@ interface ResponseItem {
 export function RespuestasPage() {
   const navigate = useNavigate();
   const [items, setItems] = useState<ResponseItem[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [pin, setPin] = useState(() => sessionStorage.getItem('responses_pin') ?? '');
+  const [authorized, setAuthorized] = useState(() => Boolean(sessionStorage.getItem('responses_pin')));
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  const loadResponses = async (pinValue: string) => {
+    setLoading(true);
+    setError(null);
+    try {
+      const res = await api.getResponses(pinValue, 'instagram');
+      setItems(res.data);
+      setAuthorized(true);
+      sessionStorage.setItem('responses_pin', pinValue);
+    } catch (err) {
+      setAuthorized(false);
+      setItems([]);
+      setError(err instanceof Error ? err.message : 'No se pudieron cargar las respuestas');
+    } finally {
+      setLoading(false);
+    }
+  };
+
   useEffect(() => {
+    if (!authorized || !pin) return;
     let mounted = true;
     void (async () => {
       try {
-        const res = await api.getResponses('instagram');
+        const res = await api.getResponses(pin, 'instagram');
         if (mounted) {
           setItems(res.data);
         }
@@ -42,7 +62,16 @@ export function RespuestasPage() {
     return () => {
       mounted = false;
     };
-  }, []);
+  }, [authorized, pin]);
+
+  const handleSubmitPin = async (e: FormEvent) => {
+    e.preventDefault();
+    if (!pin.trim()) {
+      setError('Introduce el PIN para ver respuestas.');
+      return;
+    }
+    await loadResponses(pin.trim());
+  };
 
   return (
     <PageTransition>
@@ -55,12 +84,28 @@ export function RespuestasPage() {
           </div>
         </header>
         <main className={styles.content}>
+          {!authorized && (
+            <form className={styles.pinForm} onSubmit={handleSubmitPin}>
+              <p className={styles.sectionDesc}>Introduce el PIN para entrar en /respuestas.</p>
+              <input
+                className={styles.pinInput}
+                type="password"
+                value={pin}
+                onChange={(e) => setPin(e.target.value)}
+                placeholder="PIN"
+                autoComplete="off"
+              />
+              <button className={styles.viewResponsesButton} type="submit" disabled={loading}>
+                {loading ? 'Comprobando...' : 'Entrar'}
+              </button>
+            </form>
+          )}
           {loading && <p className={styles.sectionDesc}>Cargando respuestas...</p>}
           {error && <p className={styles.sectionDesc}>{error}</p>}
-          {!loading && !error && items.length === 0 && (
+          {authorized && !loading && !error && items.length === 0 && (
             <p className={styles.sectionDesc}>Todavía no hay respuestas.</p>
           )}
-          {items.map((item) => (
+          {authorized && items.map((item) => (
             <article key={item.id} className={styles.noteCard}>
               <div className={styles.noteHeader}>
                 <h3 className={styles.noteTitle}>
