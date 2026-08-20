@@ -11,6 +11,7 @@ import { TwitterPage } from './pages/TwitterPage';
 import { MusicaPage } from './pages/MusicaPage';
 import { NotasPage } from './pages/NotasPage';
 import { BlockBlastPage } from './pages/BlockBlastPage';
+import { RespuestasPage } from './pages/RespuestasPage';
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -27,6 +28,7 @@ function AnimatedRoutes() {
         <Route path="/musica" element={<MusicaPage />} />
         <Route path="/notas" element={<NotasPage />} />
         <Route path="/blockblast" element={<BlockBlastPage />} />
+        <Route path="/respuestas" element={<RespuestasPage />} />
         <Route path="*" element={<EntryPage />} />
       </Routes>
     </AnimatePresence>

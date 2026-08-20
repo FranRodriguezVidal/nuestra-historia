@@ -42,4 +42,15 @@ export const api = {
       method: 'POST',
       body: JSON.stringify(payload),
     }),
+
+  getResponses: (sectionId?: string) =>
+    request<{ success: boolean; data: Array<{
+      id: string;
+      type: 'vote' | 'comment';
+      sectionId: string;
+      questionId?: string;
+      optionId?: string;
+      text?: string;
+      createdAt: string;
+    }> }>(`/responses${sectionId ? `?sectionId=${encodeURIComponent(sectionId)}` : ''}`),
 };

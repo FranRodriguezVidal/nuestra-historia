@@ -84,3 +84,8 @@
 .success span {
   font-size: var(--text-3xl);
 }
+
+.error {
+  font-size: var(--text-sm);
+  color: #b91c1c;
+}

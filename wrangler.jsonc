@@ -10,6 +10,13 @@
 
   "compatibility_flags": ["nodejs_compat"],
 
+  "kv_namespaces": [
+    {
+      "binding": "RESPONSES_KV",
+      "id": "6d1e7ec501c44aa894f963ffa5d9a7ce"
+    }
+  ],
+
   // Assets estáticos del frontend (build de Vite)
   "assets": {
     "directory": "./dist",

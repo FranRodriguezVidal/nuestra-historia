@@ -4,18 +4,28 @@ import styles from './CommentBox.module.css';
 
 interface Props {
   prompt: string;
-  onSubmit?: (text: string) => void;
+  onSubmit?: (text: string) => Promise<void> | void;
 }
 
 export function CommentBox({ prompt, onSubmit }: Props) {
   const [text, setText] = useState('');
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!text.trim() || sent) return;
-    setSent(true);
-    onSubmit?.(text.trim());
+    if (!text.trim() || sent || sending) return;
+    setSending(true);
+    setError(null);
+    try {
+      await onSubmit?.(text.trim());
+      setSent(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'No se pudo guardar tu comentario.');
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -42,13 +52,14 @@ export function CommentBox({ prompt, onSubmit }: Props) {
             <motion.button
               type="submit"
               className={styles.submit}
-              disabled={!text.trim()}
+              disabled={!text.trim() || sending}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.97 }}
             >
-              Enviar
+              {sending ? 'Enviando...' : 'Enviar'}
             </motion.button>
           </div>
+          {error && <p className={styles.error}>{error}</p>}
         </form>
       ) : (
         <motion.div

@@ -3,14 +3,65 @@ import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 
 // Tipos de bindings de Cloudflare (ampliables con KV, D1, R2, etc.)
+interface KVListResult {
+  keys: Array<{ name: string }>;
+}
+
+interface KVBinding {
+  put(key: string, value: string): Promise<void>;
+  get(key: string): Promise<string | null>;
+  list(options?: { prefix?: string; limit?: number }): Promise<KVListResult>;
+}
+
 interface Env {
   ASSETS: { fetch: (req: Request) => Promise<Response> };
+  RESPONSES_KV: KVBinding;
   // Añadir aquí futuros bindings:
   // COMMENTS_KV: KVNamespace;
   // DB: D1Database;
 }
 
 const app = new Hono<{ Bindings: Env }>();
+
+interface VoteResponseEntry {
+  id: string;
+  type: 'vote';
+  sectionId: string;
+  questionId: string;
+  optionId: string;
+  createdAt: string;
+}
+
+interface CommentResponseEntry {
+  id: string;
+  type: 'comment';
+  sectionId: string;
+  text: string;
+  createdAt: string;
+}
+
+type ResponseEntry = VoteResponseEntry | CommentResponseEntry;
+
+type SaveResponseEntryInput =
+  | {
+    type: 'vote';
+    sectionId: string;
+    questionId: string;
+    optionId: string;
+  }
+  | {
+    type: 'comment';
+    sectionId: string;
+    text: string;
+  };
+
+async function saveResponseEntry(c: { env: Env }, entry: SaveResponseEntryInput) {
+  const createdAt = new Date().toISOString();
+  const id = crypto.randomUUID();
+  const stored: ResponseEntry = { ...entry, id, createdAt };
+  const key = `response:${createdAt}:${id}`;
+  await c.env.RESPONSES_KV.put(key, JSON.stringify(stored));
+}
 
 // CORS para desarrollo local
 app.use('/api/*', cors({ origin: '*' }));
@@ -59,8 +110,12 @@ app.post('/api/votes', async (c) => {
     return c.json({ success: false, error: 'Faltan campos: questionId, optionId' }, 400);
   }
 
-  // TODO: persistir en KV o D1 cuando esté configurado
-  console.log('[vote]', { questionId: body.questionId, optionId: body.optionId });
+  await saveResponseEntry(c, {
+    type: 'vote',
+    sectionId: 'instagram',
+    questionId: body.questionId,
+    optionId: body.optionId,
+  });
 
   return c.json({ success: true, message: 'Voto registrado' });
 });
@@ -80,10 +135,30 @@ app.post('/api/comments', async (c) => {
     return c.json({ success: false, error: 'El comentario es demasiado largo (máx. 1000 caracteres)' }, 400);
   }
 
-  // TODO: persistir en KV o D1 cuando esté configurado
-  console.log('[comment] sectionId:', body.sectionId);
+  await saveResponseEntry(c, {
+    type: 'comment',
+    sectionId: body.sectionId,
+    text: body.text,
+  });
 
   return c.json({ success: true, message: 'Comentario guardado' });
+});
+
+// ─── /api/responses ───────────────────────────────────────────────────────────
+app.get('/api/responses', async (c) => {
+  const sectionId = c.req.query('sectionId');
+  const listed = await c.env.RESPONSES_KV.list({ prefix: 'response:', limit: 1000 });
+  const rawEntries = await Promise.all(
+    listed.keys.map(async (item: { name: string }) => c.env.RESPONSES_KV.get(item.name)),
+  );
+
+  const parsed = rawEntries
+    .filter((value: string | null): value is string => Boolean(value))
+    .map((value: string) => JSON.parse(value) as ResponseEntry)
+    .filter((entry: ResponseEntry) => (sectionId ? entry.sectionId === sectionId : true))
+    .sort((a: ResponseEntry, b: ResponseEntry) => b.createdAt.localeCompare(a.createdAt));
+
+  return c.json({ success: true, data: parsed });
 });
 
 // ─── /api/uploads ─────────────────────────────────────────────────────────────
