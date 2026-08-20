@@ -26,7 +26,7 @@ export function RespuestasPage() {
     setLoading(true);
     setError(null);
     try {
-      const res = await api.getResponses(pinValue, 'instagram');
+      const res = await api.getResponses(pinValue);
       setItems(res.data);
       setAuthorized(true);
       sessionStorage.setItem('responses_pin', pinValue);
@@ -44,7 +44,7 @@ export function RespuestasPage() {
     let mounted = true;
     void (async () => {
       try {
-        const res = await api.getResponses(pin, 'instagram');
+        const res = await api.getResponses(pin);
         if (mounted) {
           setItems(res.data);
         }
@@ -113,6 +113,7 @@ export function RespuestasPage() {
                 </h3>
                 <span className={styles.noteDate}>{new Date(item.createdAt).toLocaleString()}</span>
               </div>
+              <p className={styles.noteContent}><strong>Sección:</strong> {item.sectionId}</p>
               {item.type === 'vote' ? (
                 <>
                   <p className={styles.noteContent}><strong>Pregunta:</strong> {item.questionId}</p>
