@@ -49,7 +49,7 @@ export const STORY_SECTIONS: StorySection[] = [
   },
   {
     id: 'notas',
-    title: 'Comentario',
+    title: 'Notas',
     description:
       'Aquí donde escribo mini cartas, que te escribía incluso que no llegabas a leer y también compartimos nuestros planes y objetivos como el calendario.',
     icon: '/icons/notas.webp',

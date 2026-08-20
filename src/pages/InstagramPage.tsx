@@ -46,6 +46,7 @@ export function InstagramPage() {
           <div className={styles.headerContent}>
             <img src="/icons/instagram.svg" alt="Instagram" className={styles.sectionIconImage} />
             <h1 className={styles.sectionTitle}>Instagram</h1>
+            <p className={styles.sectionDesc}>Todo empezó aquí.</p>
             <p className={styles.sectionDesc}>Aquí fue la primera vez que supe que tú existías.</p>
           </div>
         </header>
