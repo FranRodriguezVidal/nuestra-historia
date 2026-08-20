@@ -23,17 +23,6 @@ export function HomePage() {
 
       {/* Secciones */}
       <main className={styles.main}>
-        <motion.div
-          className={styles.sectionLabel}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.3 }}
-        >
-          <span className={styles.labelLine} />
-          <span className={styles.labelText}>Explora</span>
-          <span className={styles.labelLine} />
-        </motion.div>
-
         <div className={styles.cards}>
           {STORY_SECTIONS.map((section, i) => (
             <StoryCard key={section.id} section={section} index={i} />

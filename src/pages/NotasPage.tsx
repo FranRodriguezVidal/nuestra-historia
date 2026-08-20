@@ -14,9 +14,11 @@ export function NotasPage() {
         <header className={styles.sectionHeader}>
           <button className={styles.back} onClick={() => navigate('/inicio')}>← Volver</button>
           <div className={styles.headerContent}>
-            <span className={styles.sectionIcon}>📝</span>
-            <h1 className={styles.sectionTitle}>Notas</h1>
-            <p className={styles.sectionDesc}>Lo que escribí pensando en ti.</p>
+            <img src="/icons/notas.webp" alt="Notas" className={styles.sectionIconImage} />
+            <h1 className={styles.sectionTitle}>Comentario</h1>
+            <p className={styles.sectionDesc}>
+              Aquí donde escribo mini cartas, que te escribía incluso que no llegabas a leer y también compartimos nuestros planes y objetivos como el calendario.
+            </p>
           </div>
         </header>
 

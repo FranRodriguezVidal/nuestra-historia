@@ -70,16 +70,6 @@
   font-size: var(--text-base);
   font-weight: 600;
   color: var(--color-text);
-  margin-bottom: var(--space-1);
-}
-
-.description {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.4;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .arrow {

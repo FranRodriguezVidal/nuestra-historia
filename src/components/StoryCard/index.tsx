@@ -29,7 +29,6 @@ export function StoryCard({ section, index }: Props) {
       </span>
       <div className={styles.content}>
         <h3 className={styles.title}>{section.title}</h3>
-        <p className={styles.description}>{section.description}</p>
       </div>
       <span className={styles.arrow}>›</span>
     </motion.button>

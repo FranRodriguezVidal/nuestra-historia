@@ -30,15 +30,15 @@ export function WhatsAppPage() {
         <header className={styles.sectionHeader}>
           <button className={styles.back} onClick={() => navigate('/inicio')}>← Volver</button>
           <div className={styles.headerContent}>
-            <span className={styles.sectionIcon}>💬</span>
+            <img src="/icons/whatsap.png" alt="WhatsApp" className={styles.sectionIconImage} />
             <h1 className={styles.sectionTitle}>WhatsApp</h1>
-            <p className={styles.sectionDesc}>Conversaciones que guardan nuestra historia.</p>
+            <p className={styles.sectionDesc}>Aquí comenzamos a encajar las cosas y muchas historias, en la buena y en la mala.</p>
           </div>
         </header>
 
         <main className={styles.content}>
           <div className={styles.chatNote}>
-            <p>📖 Esta es una recreación narrativa, no una conversación real.</p>
+            <p>En este chat se puede convertir un libro lleno de todo tipo de cosas, incluso secretos de otra persona que nos podrían meter en la cárcel 🤐.</p>
           </div>
 
           <div className={styles.chat}>

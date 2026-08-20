@@ -66,6 +66,7 @@ export interface VoteOption {
   id: string;
   label: string;
   emoji?: string;
+  image?: string;
 }
 
 export interface CommentBlock {

@@ -14,9 +14,9 @@ export function MusicaPage() {
         <header className={styles.sectionHeader}>
           <button className={styles.back} onClick={() => navigate('/inicio')}>← Volver</button>
           <div className={styles.headerContent}>
-            <span className={styles.sectionIcon}>🎵</span>
-            <h1 className={styles.sectionTitle}>Música</h1>
-            <p className={styles.sectionDesc}>Las canciones que nos definen.</p>
+            <img src="/icons/spofity.webp" alt="Música" className={styles.sectionIconImage} />
+            <h1 className={styles.sectionTitle}>Spofity</h1>
+            <p className={styles.sectionDesc}>Nuestras canciones favoritas, dedicaciones y un recuerdo inolvidable en el Wanda con Bad Bunny.</p>
           </div>
         </header>
 
@@ -35,7 +35,7 @@ export function MusicaPage() {
                   {song.coverSrc ? (
                     <img src={song.coverSrc} alt={song.title} />
                   ) : (
-                    <span className={styles.songCoverPlaceholder}>🎵</span>
+                    <img src="/icons/spofity.webp" alt="Portada de música" />
                   )}
                 </div>
                 <div className={styles.songInfo}>

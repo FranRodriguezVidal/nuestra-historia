@@ -44,9 +44,9 @@ export function InstagramPage() {
         <header className={styles.sectionHeader}>
           <button className={styles.back} onClick={() => navigate('/inicio')}>← Volver</button>
           <div className={styles.headerContent}>
-            <span className={styles.sectionIcon}>📸</span>
+            <img src="/icons/instagram.svg" alt="Instagram" className={styles.sectionIconImage} />
             <h1 className={styles.sectionTitle}>Instagram</h1>
-            <p className={styles.sectionDesc}>Momentos capturados, historias compartidas.</p>
+            <p className={styles.sectionDesc}>Aquí fue la primera vez que supe que tú existías.</p>
           </div>
         </header>
 

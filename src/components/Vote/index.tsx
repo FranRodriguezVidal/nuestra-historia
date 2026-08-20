@@ -36,7 +36,12 @@ export function Vote({ question, options, onVote }: Props) {
             whileHover={!voted ? { scale: 1.03 } : {}}
             whileTap={!voted ? { scale: 0.96 } : {}}
           >
-            {opt.emoji && <span className={styles.emoji}>{opt.emoji}</span>}
+            {opt.image && (
+              <span className={styles.optionIcon}>
+                <img src={opt.image} alt={opt.label} className={styles.optionImage} />
+              </span>
+            )}
+            {!opt.image && opt.emoji && <span className={styles.emoji}>{opt.emoji}</span>}
             <span>{opt.label}</span>
           </motion.button>
         ))}

@@ -16,7 +16,7 @@ export function GaleriaPage() {
         <header className={styles.sectionHeader}>
           <button className={styles.back} onClick={() => navigate('/inicio')}>← Volver</button>
           <div className={styles.headerContent}>
-            <span className={styles.sectionIcon}>🖼️</span>
+            <img src="/icons/galeria.png" alt="Galería" className={styles.sectionIconImage} />
             <h1 className={styles.sectionTitle}>Galería</h1>
             <p className={styles.sectionDesc}>Un álbum de recuerdos que nunca olvidaré.</p>
           </div>

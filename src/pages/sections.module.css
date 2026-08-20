@@ -45,6 +45,15 @@
   display: block;
 }
 
+.sectionIconImage {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-2);
+  display: block;
+}
+
 .sectionTitle {
   font-family: var(--font-serif);
   font-size: var(--text-3xl);

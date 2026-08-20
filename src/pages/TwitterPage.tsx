@@ -43,7 +43,7 @@ export function TwitterPage() {
         <header className={styles.sectionHeader}>
           <button className={styles.back} onClick={() => navigate('/inicio')}>← Volver</button>
           <div className={styles.headerContent}>
-            <span className={styles.sectionIcon}>𝕏</span>
+            <img src="/icons/twitter.svg" alt="Twitter / X" className={styles.sectionIconImage} />
             <h1 className={styles.sectionTitle}>Twitter / X</h1>
             <p className={styles.sectionDesc}>Pensamientos en 280 caracteres.</p>
           </div>
