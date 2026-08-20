@@ -23,8 +23,12 @@ export function GaleriaPage() {
         </header>
 
         <main className={styles.content}>
+          <div className={styles.galleryIntro}>
+            <p className={styles.sectionDesc}>No son muchas fotos, pero cada una guarda un recuerdo que nunca voy a olvidar. Gracias por todo, por cada momento, por cada risa y por cada detalle que me hizo sentirte aún más cerca. Te quiero.</p>
+          </div>
+
           <div className={styles.gallery}>
-            {SAMPLE_PHOTOS.map((photo, i) => (
+            {SAMPLE_PHOTOS.slice(0, 10).map((photo, i) => (
               <motion.button
                 key={photo.id}
                 className={styles.galleryItem}
