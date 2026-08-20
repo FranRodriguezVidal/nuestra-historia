@@ -60,7 +60,7 @@ export function NotasPage() {
             <img src="/icons/notas.webp" alt="Notas" className={styles.sectionIconImage} />
             <h1 className={styles.sectionTitle}>Notas</h1>
             <p className={styles.sectionDesc}>
-              Aquí donde escribo mini cartas, que te escribía incluso que no llegabas a leer y también compartimos nuestros planes y objetivos como el calendario.
+              Aquí donde escribo mini cartas, que te escribía incluso que no llegabas a leer y también compartimos nuestros planes y objetivos como el calendario. Y muchas de ellas sin corregir, muchas ortografias y queria demostrar las notas que tengo para ti sin tapar, execpto la ultima que he hecho manualmente
             </p>
           </div>
         </header>

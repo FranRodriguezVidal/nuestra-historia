@@ -265,7 +265,14 @@ export const SAMPLE_NOTES: Note[] = [
     id: 'note-planes',
     title: 'Planes (compartido con Luuuchii❤️‍🩹)',
     content:
-      'Planes \n\n- Ver atardecer\n\n- Cenar\n- Desayunar juntos\n- Dormir juntos\n\n- Viajar/escapada\n- Ver una peli juntos\n- Su pulsera\n- Funda\n- Comprar su collar\n- picnic sorpresa\n- Ir al cine\n- Cocinar juntos\n- Meses de comida extranjera\n- Feria\n- Ir a tiendas y pillar un libro para ella\n- Fotomatón\n- Helados kalua\n- Paseo nocturno (como el febrero)\n- Ir al mejorada\n- acompañar a la uni\n- comer mariscos\n- pijamas conjuntados\n- Trends TikToks no se toca nada lo q he pasado, tu solo vete metiendo cada nota q pone la fecha y el ultimo es lo de planes compartido con lucia y luego agrega una nota mas donde escribire una manualmente y luego pon una caja de comentario donde ella quiere opinar o algo al respecto y por ultimo pon te ha gustado la pagina solo votar si o no, gracias, luego mas adelante por ultimo las fotos',
+      'Planes \n\n- Ver atardecer\n\n- Cenar\n- Desayunar juntos\n- Dormir juntos\n\n- Viajar/escapada\n- Ver una peli juntos\n- Su pulsera\n- Funda\n- Comprar su collar\n- picnic sorpresa\n- Ir al cine\n- Cocinar juntos\n- Meses de comida extranjera\n- Feria\n- Ir a tiendas y pillar un libro para ella\n- Fotomatón\n- Helados kalua\n- Paseo nocturno (como el febrero)\n- Ir al mejorada\n- acompañar a la uni\n- comer mariscos\n- pijamas conjuntados\n- Trends TikToks',
     date: 'Planes',
   },
+  { 
+    id: 'note-manual',
+    title: '100 perdones y 1 oportunidad',
+    content:
+      'Perdones: \n\n- Ir a la playa\n- Hacer senderismo\n- Noche de juegos\n- Cocinar juntos\n- Ver series\n- Ir a conciertos\n- Picnic en el parque\n- Viaje sorpresa\n- Taller de arte\n- Sesión de fotos\n- Ir a museos\n- Clases de baile\n- Maratón de películas\n- Excursión a la montaña\n- Cena romántica\n- Paseo en bicicleta\n- Tarde de spa\n- Karaoke\n- Voluntariado juntos',
+    date: 'Planes 2', 
+  }
 ];
