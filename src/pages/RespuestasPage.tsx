@@ -86,7 +86,7 @@ export function RespuestasPage() {
         <main className={styles.content}>
           {!authorized && (
             <form className={styles.pinForm} onSubmit={handleSubmitPin}>
-              <p className={styles.sectionDesc}>Introduce el PIN para entrar en /respuestas.</p>
+              <p className={styles.sectionDesc}>Introduce el PIN para entrar en /preguntas.</p>
               <input
                 className={styles.pinInput}
                 type="password"

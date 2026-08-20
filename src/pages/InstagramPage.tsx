@@ -144,7 +144,7 @@ export function InstagramPage() {
           />
 
           <CommentBox
-            prompt="Déjame tu opinión o comentario final de esta historia."
+            prompt="Mensaje de comentario: pon algo que opinar o que quieras comentar."
             onSubmit={handleFinalComment}
           />
         </main>

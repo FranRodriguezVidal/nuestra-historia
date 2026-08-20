@@ -28,6 +28,7 @@ function AnimatedRoutes() {
         <Route path="/musica" element={<MusicaPage />} />
         <Route path="/notas" element={<NotasPage />} />
         <Route path="/blockblast" element={<BlockBlastPage />} />
+        <Route path="/preguntas" element={<RespuestasPage />} />
         <Route path="/respuestas" element={<RespuestasPage />} />
         <Route path="*" element={<EntryPage />} />
       </Routes>
