@@ -2,6 +2,8 @@
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { PageTransition } from '../components/PageTransition';
+import { CommentBox } from '../components/CommentBox';
+import { api } from '../services/api';
 import styles from './sections.module.css';
 
 const MESSAGES = [
@@ -26,6 +28,13 @@ const MESSAGES = [
 
 export function WhatsAppPage() {
   const navigate = useNavigate();
+  
+  const handleWhatsAppComment = async (text: string) => {
+    await api.sendComment({
+      sectionId: 'whatsapp',
+      text,
+    });
+  };
 
   return (
     <PageTransition>
@@ -62,6 +71,23 @@ export function WhatsAppPage() {
                 </motion.div>
               </div>
             ))}
+
+            <motion.div
+              className={`${styles.bubble} ${styles.bubbleThem}`}
+              initial={{ opacity: 0, y: 12, scale: 0.95 }}
+              whileInView={{ opacity: 1, y: 0, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: MESSAGES.length * 0.06, duration: 0.3 }}
+            >
+              <p className={styles.bubbleText}>pon algo que opinar o que quieras comentar.</p>
+            </motion.div>
+
+            <div className={styles.commentInChat}>
+              <CommentBox
+                prompt="Escribe aquí tu comentario."
+                onSubmit={handleWhatsAppComment}
+              />
+            </div>
           </div>
         </main>
       </div>
