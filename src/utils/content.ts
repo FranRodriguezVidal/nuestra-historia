@@ -241,7 +241,7 @@ export const SAMPLE_SONGS: Song[] = [
     date: '17 may 2025',
     duration: '3:52',
     audioSrc: '/audio/Mora Ft. Ryan Castro - MIL VIDAS.mp3',
-    note: 'Una de esas canciones que nos dedica y que me hace pensar en todo lo que hemos vivido juntos.',
+    note: 'Una de esas canciones que nos dedicamos porque es mi cantante favorito xd.',
   },
   {
     id: 'song-5',
@@ -251,7 +251,7 @@ export const SAMPLE_SONGS: Song[] = [
     date: '20 jun 2025',
     duration: '3:29',
     audioSrc: '/audio/Mora Ft. De La Rose - AURORA.mp3',
-    note: 'A veces tambien te he dedicado esta canción porque me recuerda a ti y a esos momentos tranquilos que compartimos.',
+    note: 'A veces tambien te he dedicado esta canción porque me recuerda a ti.',
   },
   {
     id: 'song-dedicate',
