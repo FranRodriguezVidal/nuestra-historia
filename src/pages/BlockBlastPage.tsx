@@ -13,7 +13,7 @@ const MATCHES = [
   { id: '5', title: 'Nintendo switch', score: '', note: 'Tenemos la nintendo, pero nunca hemos jugado 1 vs 1 o juegos similares en la consola.' },
   { id: '6', title: 'Cartas de Holanda', score: '', note: 'Eres buenisima jugandolas, quiero mi revancha y poder ganarte' },
   { id: '7', title: 'Te toca a ti', score: '', note: 'Bueno te toca a ti, propone algo, el que quieras, venga di una anda' },
-];
+  ];
 
 export function BlockBlastPage() {
   const navigate = useNavigate();

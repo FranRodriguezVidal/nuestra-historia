@@ -15,7 +15,7 @@ const MESSAGES = [
   { id: '6', from: 'them', text: 'Escribiendo...', time: '18:48', date: '' },
   { id: '7', from: 'me', text: 'joer por si que esta largo el texto', time: '18:49', date: '' },
   {
-    id: '8 ',
+    id: '8',
     from: 'them',
     text: 'Aquí, en esos casi 6 años, ese chat literalmente es un libro, lleno de todo tipo de cosas, incluso secretos de otra persona que nos podrían meter en la cárcel, nah, algunas cosillas que hemos pasado como por ejemplo criticar, contar chismes, pero bueno, lo importante es que hemos encajado las cosas y muchas historias, en la buena y en la mala.',
     time: '18:52',
@@ -25,7 +25,7 @@ const MESSAGES = [
   { id: '10', from: 'them', text: 'No olvidaré los buenos momentos que hemos pasado, por ejemplo Cercedilla, en La Gavia (perdón, éramos casi algo), pero te diré momentos que hemos compartido, como por ejemplo tu cumpleaños sorpresa, Parque de Atracciones, 100 Montaditos, da igual si estamos solos o con amigos, contigo siempre me lo paso muy bien, aunque los últimos días no fueron tan bien, pero asumo que es mi culpa por no poner bien el humor y espero que podamos compartir más momentos contigo, contigo siempre aprendo muchas cosas, cada día aprendo más, me das muchas lecciones, broncas bien merecidas, sin ti podría ser otra persona o distinta, obviamente me queda mucho por mejorar, y gracias por todo', time: '18:56', date: '' },
   { id: '11', from: 'me', text: 'joder vaya textazo, me da pereza leer eh', time: '18:59', date: '' },
   { id: '12', from: 'them', text: 'jajaja bueno, espero que te guste, ah y no me olvido de las videollamadas que hacíamos, de verdad en algunas videollamadas habíamos llegado a hablar conversaciones profundas pero bonitas jejej', time: '19:00', date: '' },
-];
+  ];
 
 export function WhatsAppPage() {
   const navigate = useNavigate();

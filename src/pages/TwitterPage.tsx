@@ -87,7 +87,6 @@ const TWEETS = [
     likes: 2000,
     retweets: 2304,
   },
-
 ];
 
 export function TwitterPage() {

@@ -128,32 +128,78 @@ export const SAMPLE_CHAPTER: Chapter = {
 export const SAMPLE_PHOTOS: GalleryPhoto[] = [
   {
     id: 'photo-1',
-    src: 'https://picsum.photos/seed/historia1/800/600',
+    src: '/images/Fuerteventura_valla.jpeg',
     alt: 'Foto placeholder 1',
-    date: '2024-01-01',
-    caption: 'Placeholder — reemplazar con foto real',
+    date: '2026-07',
+    caption: 'Fuerteventura',
   },
   {
     id: 'photo-2',
-    src: 'https://picsum.photos/seed/historia2/800/1000',
-    alt: 'Foto placeholder 2',
-    date: '2024-02-14',
-    caption: 'Placeholder — reemplazar con foto real',
+    src: '/images/Fuerteventura_lago.jpeg',
+    alt: 'Foto Fuerteventura lago',
+    date: '2026-07',
+    caption: 'Fuerteventura',
   },
   {
     id: 'photo-3',
-    src: 'https://picsum.photos/seed/historia3/800/600',
-    alt: 'Foto placeholder 3',
-    date: '2024-03-20',
-    caption: 'Placeholder — reemplazar con foto real',
+    src: '/images/Piscina_Fuerteventura.jpeg',
+    alt: 'Foto piscina Fuerteventura',
+    date: '2026-07',
+    caption: 'En la pisci de la casa de Luu en Fuerteventura',
   },
   {
     id: 'photo-4',
-    src: 'https://picsum.photos/seed/historia4/600/800',
-    alt: 'Foto placeholder 4',
-    date: '2024-04-10',
-    caption: 'Placeholder — reemplazar con foto real',
+    src: '/images/Fuerteventura_Guapa.jpeg',
+    alt: 'Foto Fuerteventura playa',
+    date: '2026-07',
+    caption: 'Selfie con la guapa',
   },
+
+    {
+    id: 'photo-5',
+    src: '/images/Fuerteventura_IMBECIL.jpeg',
+    alt: 'Foto Fuerteventura imbecil',
+    date: '2026-07',
+    caption: 'Selfie con el imbecil',
+  },
+
+  {
+    id: 'photo-6',  
+    src: '/images/CUMPLE.jpeg',
+    alt: 'Cumpleaños de Luuuchi',
+    date: '2025-04-05',
+    caption: 'TU CUMPLEAÑOS',
+  },
+  
+    {
+    id: 'photo-7',  
+    src: '/images/CERCEDILLA.jpeg',
+    alt: 'Cercedilla',
+    date: '2025-12-08',
+    caption: 'Día en Cercedilla',
+  },
+  {
+    id: 'photo-8',  
+    src: '/images/RIVAS.jpeg',
+    alt: 'Rivas',
+    date: '2025-05-18',
+    caption: 'Día en Rivas',
+  },
+    {
+    id: 'photo-9',  
+    src: '/images/GOIKO.jpeg',
+    alt: 'Goiko',
+    date: '2025-12-14',
+    caption: 'Día en Goiko',
+  }
+  ,
+    {
+    id: 'photo-10',
+    src: '/images/QUEDADAS.jpeg',
+    alt: 'Quedadas',
+    date: '2024-02-03',
+    caption: 'De quedadas',
+  }
 ];
 
 export const SAMPLE_SONGS: Song[] = [
@@ -270,9 +316,9 @@ export const SAMPLE_NOTES: Note[] = [
   },
   { 
     id: 'note-manual',
-    title: '100 perdones y 1 oportunidad',
+    title: 'Perdon y oportunidad',
     content:
-      'Perdones: \n\n- Ir a la playa\n- Hacer senderismo\n- Noche de juegos\n- Cocinar juntos\n- Ver series\n- Ir a conciertos\n- Picnic en el parque\n- Viaje sorpresa\n- Taller de arte\n- Sesión de fotos\n- Ir a museos\n- Clases de baile\n- Maratón de películas\n- Excursión a la montaña\n- Cena romántica\n- Paseo en bicicleta\n- Tarde de spa\n- Karaoke\n- Voluntariado juntos',
-    date: 'Planes 2', 
+      'Bueno, lo primero de todo, yo tenia pensado hacerte una linda sorpresita de como agradecimientos y los recuerdos que hemos pasado juntos, notas, fotos, como nos conocimos y tal, solo tenia pensado hacerte, y no hacer pedirte otra oportunidad o rogarse pero...siempre hay una linea que se me escapara, lo primero de todo quiero pedirte perdon por hacerte daño no en sola esta ocasion sino en todas las ocasiones que te he hecho daño, tambien quiero pedirte perdon por no haber sabido valorar lo que tenia contigo, perdon por perder esa grandiosa oportunidad, y acabe muy mal, que con un no, no habria pasado nada, perdon por mostrarte mis malos actitudes en los ultimos dias y los dias ocasionados, y tambien pido perdon por ser muy insistente y rayarme mucho cuando es una cosa tonteria o mas bien una cosa bonita o positiva para mi, tambien pido perdon por no supe valorar esa oportunidad que me diste, y pido perdon por usar palabras si fueramos novios no habria pasado, pido perdon por usarlo y se que es muy feo y no debi decirte, pido perdon por romper la confianza que tenemos, y creo escribiria muchos perdones, incluso perdon por el celos que tuve cuando las cosas son logicas de no ponerme celos (ya sabes de sobra), tambien pido perdon por no cumplir las promesas, cuando debi callarme y no hablar mucho y ojala me dieses otra oportunidad, y trabajare mucho con si mismo, hare todo lo posible para demostrarte, quiero intentarlo de nuevo, se que es muy dificil para ti, para mi me he hecho mucho daño de que te he fallado y no he hecho las cosas bien, asumo el error, y aprenderme la leccion, y la verdad te estoy extrañando un monton y ya estaria, gracias por leer tooooooodo el texto, y se que te va costar leer todo con las ortografias que tengo y espero que te haya gustado. ',
+    date: 'Perdones y oportunidades', 
   }
 ];

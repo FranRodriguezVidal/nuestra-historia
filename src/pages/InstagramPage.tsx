@@ -43,14 +43,14 @@ const POSTS = [
     caption: 'Este día fue especial porque nos vimos por primera vez y no sabia como iba a ser, y tenia nervios y no se si recordaras que tenia las manos sudadas y estuvimos hablando y tal, pero ese dia nunca olvidare que hemos quedado por primera vez a darnos un gran paseo hasta que tuvimos meter en una iglesia que no conociamos y oscura tambien jejeje, y ese dia me pregunaste, nunca olvide la pregunta que me hiciste y me arrepiento mucho de que no he respondido o lo que yo queria responder, por culpa del tiempo y de mi mente, la pregunta era que si creemos que podriamos llegar a ser algo mas, yo recuerdo que dije que no lo se, que nunca se sabe o algo asi similar, y me arrepineto mucho, porque si hubiera corregido esa respuesta que era UN SI GRANDE ',
     date: 'UN DIA ESPECIAL DE FEBRERO',
   },
-    {
+  {
     id: '6',
     image: 'images/line5ingles.jpg',
     likes: 312,
     caption: 'Un mini ancedota de este dia, me has sorpendido mucho cuando hablaste con unos turistas ingles dando instrucciones de como llegar en el metro y yo dandote en español y tu traduciendolas, al terminar, me quede loco, flipado de ti, y eras una tia muy inteligente y me quede impresionado de ti, y me di cuenta que no estoy con una persona normal y tal, no me acuerdo mucho de este dia, porque ha sido una despedida espontanea y no se si nos hemos despedido con un piquito (si lo es, fuiste la primera persona en besar)',
     date: 'UN DIA ESPECIAL DE FEBRERO',
   },
-      {
+  {
     id: '7',
     image: 'images/chatfotos.png',
     likes: 312,
